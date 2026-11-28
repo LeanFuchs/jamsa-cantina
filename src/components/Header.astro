@@ -2,7 +2,7 @@
 import { siteInfo as info } from '../lib/content';
 import logo from '../assets/logo.png'; 
 import { Image } from 'astro:assets';
-import whatsappUrl from '../utils/get-whatsapp-url'
+import reservationsUrl from '../utils/get-reservations-url'
 
 const { t, currentLang = 'es' } = Astro.props;
 
@@ -89,7 +89,7 @@ const links = [
         <a class="btn btn-ghost btn-sm sm:btn-md font-medium hidden sm:inline-flex" href={info.menuUrl} target="_blank" rel="noreferrer">{t.cta.menu}</a>
       )}
 
-      <a class="btn btn-primary btn-sm sm:btn-md font-semibold shadow-sm" href={whatsappUrl} target="_blank" rel="noreferrer">
+      <a class="btn btn-primary btn-sm sm:btn-md font-semibold shadow-sm" href={reservationsUrl} target="_blank" rel="noreferrer">
         {t.footer.reservation}
       </a>
     </div>

@@ -2,7 +2,7 @@
 import { Image } from 'astro:assets';
 import { siteInfo as info } from '../lib/content';
 import hero from '../assets/hero.webp';
-import whatsappUrl from '../utils/get-whatsapp-url'
+import reservationsUrl from '../utils/get-reservations-url'
 
 const { t } = Astro.props;
 ---
@@ -27,8 +27,8 @@ const { t } = Astro.props;
       <p class="mt-5 max-w-xl text-lg leading-8 text-base-100/90 sm:text-xl">{t.business.tagline}</p>
       
       <div class="mt-8 flex flex-col sm:flex-row sm:items-center gap-4">
-        <a class="min-w-[190px] btn btn-primary btn-lg px-8 shadow-lg text-[#f4eadb]" href={whatsappUrl} target="_blank" rel="noreferrer">
-          {t.cta.reservationWhatsapp}
+        <a class="min-w-[190px] btn btn-primary btn-lg px-8 shadow-lg text-[#f4eadb]" href={reservationsUrl} target="_blank" rel="noreferrer">
+          {t.cta.reservation}
         </a>
         
         <a class="btn min-w-[190px] btn-lg px-8 border-none bg-[#f4eadb] hover:bg-[#eaddc9] text-[#005a66]" href={info.menuUrl} target="_blank" rel="noreferrer">

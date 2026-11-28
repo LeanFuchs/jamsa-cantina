@@ -1,6 +1,6 @@
 ---
 import { formatAddress, siteInfo as info } from '../lib/content';
-import whatsappUrl from '../utils/get-whatsapp-url'
+import reservationsUrl from '../utils/get-reservations-url'
 
 const { t } = Astro.props;
 
@@ -83,8 +83,8 @@ const safeHours = Array.isArray(hoursData) ? hoursData : [];
             <a class="btn btn-primary btn-sm h-11 font-semibold w-full" href={info.mapUrl} target="_blank" rel="noreferrer">
               {t.cta.directions}
             </a>
-            <a class="btn btn-ghost border-base-300 btn-sm h-11 font-medium w-full" href={whatsappUrl} target="_blank" rel="noreferrer">
-              {t.cta.reservationWhatsapp}
+            <a class="btn btn-ghost border-base-300 btn-sm h-11 font-medium w-full" href={reservationsUrl} target="_blank" rel="noreferrer">
+              {t.cta.reservation}
             </a>
           </div>
         </div>

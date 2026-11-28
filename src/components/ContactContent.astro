@@ -1,7 +1,7 @@
 ---
 import LocationCard from './LocationCard.astro';
 import { siteInfo as info } from '../lib/content';
-import whatsappUrl from '../utils/get-whatsapp-url';
+import reservationsUrl from '../utils/get-reservations-url';
 
 const { t } = Astro.props;
 ---
@@ -18,8 +18,8 @@ const { t } = Astro.props;
     </h1>
     
     <div class="mt-8 flex flex-col sm:flex-row gap-4 w-full justify-start lg:justify-center items-center">
-      <a class="btn btn-primary btn-md px-8 shadow-md w-full sm:w-auto min-w-[160px]" href={whatsappUrl} target="_blank" rel="noreferrer">
-        {t.cta.reservationWhatsapp}
+      <a class="btn btn-primary btn-md px-8 shadow-md w-full sm:w-auto min-w-[160px]" href={reservationsUrl} target="_blank" rel="noreferrer">
+        {t.cta.reservation}
       </a>
       <a class="btn btn-outline border-neutral text-neutral hover:bg-neutral hover:text-base-100 btn-md px-8 w-full sm:w-auto min-w-[160px]" href={info.menuUrl} target="_blank" rel="noreferrer">
         {t.cta.menu}

@@ -15,12 +15,12 @@
   "mapEmbedUrl": "https://www.google.com/maps?q=Soler%204201%2C%20Ciudad%20Autónoma%20de%20Buenos%20Aires%2C%20AR&output=embed",
   "hours": [
     { "dayKey": "monday", "closed": true, "display": "Cerrado", "intervals": [] },
-    { "dayKey": "tuesday", "closed": false, "display": "7:00 PM - 12:00 AM", "intervals": [{ "opens": "19:00", "closes": "00:00" }] },
-    { "dayKey": "wednesday", "closed": false, "display": "7:00 PM - 12:00 AM", "intervals": [{ "opens": "19:00", "closes": "00:00" }] },
-    { "dayKey": "thursday", "closed": false, "display": "7:00 PM - 12:00 AM", "intervals": [{ "opens": "19:00", "closes": "00:00" }] },
-    { "dayKey": "friday", "closed": false, "display": "7:00 PM - 12:00 AM", "intervals": [{ "opens": "19:00", "closes": "00:00" }] },
-    { "dayKey": "saturday", "closed": false, "display": "12:00 PM - 4:00 PM y 8:00 PM - 12:00 AM", "intervals": [{ "opens": "12:00", "closes": "16:00" }, { "opens": "20:00", "closes": "00:00" }] },
-    { "dayKey": "sunday", "closed": false, "display": "12:00 PM - 4:00 PM y 8:00 PM - 12:00 AM", "intervals": [{ "opens": "12:00", "closes": "16:00" }, { "opens": "20:00", "closes": "00:00" }] }
+    { "dayKey": "tuesday", "closed": false, "display": "8:00 PM - 11:00 PM", "intervals": [{ "opens": "20:00", "closes": "23:00" }] },
+    { "dayKey": "wednesday", "closed": false, "display": "8:00 PM - 11:00 PM", "intervals": [{ "opens": "20:00", "closes": "23:00" }] },
+    { "dayKey": "thursday", "closed": false, "display": "8:00 PM - 11:59 PM", "intervals": [{ "opens": "20:00", "closes": "23:59" }] },
+    { "dayKey": "friday", "closed": false, "display": "8:00 PM - 11:59 PM", "intervals": [{ "opens": "20:00", "closes": "23:59" }] },
+    { "dayKey": "saturday", "closed": false, "display": "1:00 PM - 3:00 PM y 8:00 PM - 11:59 PM", "intervals": [{ "opens": "13:00", "closes": "15:00" }, { "opens": "20:00", "closes": "23:59" }] },
+    { "dayKey": "sunday", "closed": false, "display": "1:00 PM - 3:00 PM y 8:00 PM - 11:59 PM", "intervals": [{ "opens": "13:00", "closes": "15:00" }, { "opens": "20:00", "closes": "23:59" }] }
   ],
   "images": {
     "hero": "/images/hero.jpg",
