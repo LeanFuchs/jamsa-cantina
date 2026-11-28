@@ -28,7 +28,7 @@ export default {
     menu: 'Menú',
     instagram: 'Instagram',
     followInstagram: 'Seguinos en Instagram',
-    reservationWhatsapp: 'Reservar mesa',
+    reservation: 'Reservar mesa',
   },
   labels: {
     address: 'Dirección',
