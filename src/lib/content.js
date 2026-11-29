@@ -27,12 +27,12 @@ export const siteInfo = {
   },
   hours: [
     { dayKey: "monday", closed: true, display: "Cerrado" },
-    { dayKey: "tuesday", closed: false, display: "7:00 PM - 12:00 AM", intervals: [{ opens: "19:00", closes: "23:59" }] },
-    { dayKey: "wednesday", closed: false, display: "7:00 PM - 12:00 AM", intervals: [{ opens: "19:00", closes: "23:59" }] },
-    { dayKey: "thursday", closed: false, display: "7:00 PM - 12:00 AM", intervals: [{ opens: "19:00", closes: "23:59" }] },
-    { dayKey: "friday", closed: false, display: "7:00 PM - 12:00 AM", intervals: [{ opens: "19:00", closes: "23:59" }] },
-    { dayKey: "saturday", closed: false, display: "12:00 PM - 4:00 PM y 8:00 PM - 12:00 AM", intervals: [{ opens: "12:00", closes: "16:00" }, { opens: "20:00", closes: "23:59" }] },
-    { dayKey: "sunday", closed: false, display: "12:00 PM - 4:00 PM y 8:00 PM - 12:00 AM", intervals: [{ opens: "12:00", closes: "16:00" }, { opens: "20:00", closes: "23:59" }] }
+    { dayKey: "tuesday", closed: false, display: "7:30 PM - 11:00 PM", intervals: [{ opens: "19:30", closes: "23:00" }] },
+    { dayKey: "wednesday", closed: false, display: "7:30 PM - 11:00 PM", intervals: [{ opens: "19:30", closes: "23:00" }] },
+    { dayKey: "thursday", closed: false, display: "7:30 PM - 12:00 AM", intervals: [{ opens: "19:30", closes: "00:00" }] },
+    { dayKey: "friday", closed: false, display: "7:30 PM - 12:00 AM", intervals: [{ opens: "19:30", closes: "00:00" }] },
+    { dayKey: "saturday", closed: false, display: "12:30 PM - 3:30 PM y 7:30 PM - 12:00 AM", intervals: [{ opens: "12:30", closes: "15:30" }, { opens: "19:30", closes: "00:00" }] },
+    { dayKey: "sunday", closed: false, display: "12:30 PM - 3:30 PM y 7:30 PM - 11:00 PM", intervals: [{ opens: "12:30", closes: "15:30" }, { opens: "19:30", closes: "23:00" }] }
   ]
 };
 export function interpolate(templateStr, dict = es) {
